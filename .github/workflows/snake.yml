@@ -25,7 +25,11 @@ jobs:
         with:
           github_user_name: suleymannmeral
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#facd04&color_dots=#161b22,#4a3f02,#8a7403,#c9a503,#facd04
+            dist/github-contribution-grid-snake.svg?color_snake=#facd04&color_dots=#161616,#4a3f02,#8a7403,#c9a503,#facd04
+
+      - name: Add black background
+        run: |
+          sed -i 's|\(<svg[^>]*>\)|\1<rect x="-1000" y="-1000" width="4000" height="4000" fill="#000000"/>|' dist/github-contribution-grid-snake.svg
 
       - name: Push to the output branch
         run: |
