@@ -17,7 +17,6 @@
 
 - 🎓 Software Engineering graduate, currently pursuing a thesis-based master's degree in Software Engineering
 - ⚙️ Building backend systems with **.NET**
-- 👁️ Working on computer vision projects with **OpenCV**, **MediaPipe**, and deep learning
 - ✍️ Creating software education content and contributing to the developer community
 
 ## 🛠️ Tech Stack
