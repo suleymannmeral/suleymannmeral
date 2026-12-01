@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,opencv,mysql,git,github,vs,vscode" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,git" alt="tech stack" />
 </p>
 
 ## 🚀 Projects
