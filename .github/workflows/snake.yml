@@ -25,8 +25,7 @@ jobs:
         with:
           github_user_name: suleymannmeral
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#facd04&color_dots=#161b22,#4a3f02,#8a7403,#c9a503,#facd04
 
       - name: Push to the output branch
         run: |
