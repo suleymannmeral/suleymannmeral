@@ -16,7 +16,6 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering graduate, currently pursuing a thesis-based master's degree in Software Engineering
-- 🏫 Working as an assistant/instructor in a Management Information Systems department
 - ⚙️ Building backend systems with **.NET**
 - 👁️ Working on computer vision projects with **OpenCV**, **MediaPipe**, and deep learning
 - ✍️ Creating software education content and contributing to the developer community
@@ -49,7 +48,7 @@ One of my most comprehensive projects: a software academy platform.
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg?v=2" />
 </p>
 
 ---
