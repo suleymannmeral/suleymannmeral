@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Süleyman 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+.NET+Developer;Computer+Vision+Enthusiast;Software+Engineer;Graduate+Researcher;Always+Learning+and+Sharing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FACD04&center=true&vCenter=true&width=600&lines=Backend+.NET+Developer;Computer+Vision+Enthusiast;Software+Engineer;Graduate+Researcher;Always+Learning+and+Sharing" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=suleymannmeral&label=Profile+Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=suleymannmeral&label=Profile+Views&color=facd04&labelColor=000000&style=flat" alt="profile views" />
   <a href="https://github.com/suleymannmeral?tab=followers">
-    <img src="https://img.shields.io/github/followers/suleymannmeral?label=Followers&style=flat&logo=github" alt="followers" />
+    <img src="https://img.shields.io/github/followers/suleymannmeral?label=Followers&style=flat&logo=github&color=facd04&labelColor=000000" alt="followers" />
   </a>
 </p>
 
@@ -29,22 +29,18 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=suleymannmeral&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suleymannmeral&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=suleymannmeral&show_icons=true&count_private=true&bg_color=000000&title_color=facd04&icon_color=facd04&text_color=ffffff&border_color=facd04" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suleymannmeral&layout=compact&langs_count=8&bg_color=000000&title_color=facd04&text_color=ffffff&border_color=facd04" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=suleymannmeral&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=suleymannmeral&background=000000&border=facd04&ring=facd04&fire=facd04&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=facd04&sideLabels=facd04&dates=ffffff" alt="GitHub streak" />
 </p>
 
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
