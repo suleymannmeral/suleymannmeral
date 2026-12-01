@@ -1,32 +1,54 @@
+<h1 align="center">Hi, I'm Süleyman 👋</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+.NET+Developer;Computer+Vision+Enthusiast;Software+Engineer;Graduate+Researcher;Always+Learning+and+Sharing" alt="Typing SVG" />
+</p>
 
-Software Engineer(Backend Based) / Instructor
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=suleymannmeral&label=Profile+Views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://github.com/suleymannmeral?tab=followers">
+    <img src="https://img.shields.io/github/followers/suleymannmeral?label=Followers&style=flat&logo=github" alt="followers" />
+  </a>
+</p>
 
+---
 
-Hi . I'm Suleyman. I'm a Software Engineer and master student of Software Engineering
+## 👨‍💻 About Me
 
+- 🎓 Software Engineering graduate, currently pursuing a thesis-based master's degree in Software Engineering
+- ⚙️ Building backend systems with **.NET**
+- 👁️ Working on computer vision projects with **OpenCV**, **MediaPipe**, and deep learning
+- ✍️ Creating software education content and contributing to the developer community
 
-*   ✉️  You can contact me at [mrlslymn02@gmail.com](mailto:mrlslymn02@gmail.com)
+## 🛠️ Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,opencv,mysql,git,github,vs,vscode" alt="tech stack" />
+</p>
 
-  
-  
+## 📊 GitHub Stats
 
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=suleymannmeral&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suleymannmeral&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
-### Skills 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,react,ts,python,git,visualstudio)](https://skillicons.dev)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=suleymannmeral&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-        
-### Contacts                 
-   <p align="left"> <a href="https://www.github.com/suleymannmeral" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/süleyman-meral-87241124a/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+## 🐍 Contribution Snake
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/suleymannmeral/suleymannmeral/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
+---
 
-<div>
-
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=suleymannmeral&theme=blue-green)](https://git.io/streak-stats)
-###
-###
-
-
+<p align="center">
+  <i>⭐ If you like my work, consider leaving a star on my repos!</i>
+</p>
