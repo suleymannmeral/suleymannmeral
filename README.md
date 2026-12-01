@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Süleyman 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FACD04&center=true&vCenter=true&width=600&lines=Backend+.NET+Engineer;AI+Enthusiast;Software+Engineer;Graduate+Researcher;Always+Learning+and+Sharing" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FACD04&center=true&vCenter=true&width=600&lines=Backend+.NET+Engineer;AI+Enthusiast;Software+Engineer;Always+Learning+and+Sharing" alt="Typing SVG" />
 </p>
 
 <p align="center">
