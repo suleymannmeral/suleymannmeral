@@ -16,6 +16,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering graduate, currently pursuing a thesis-based master's degree in Software Engineering
+- 🏫 Working as an assistant/instructor in a Management Information Systems department
 - ⚙️ Building backend systems with **.NET**
 - 👁️ Working on computer vision projects with **OpenCV**, **MediaPipe**, and deep learning
 - ✍️ Creating software education content and contributing to the developer community
@@ -25,6 +26,14 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,py,opencv,mysql,git,github,vs,vscode" alt="tech stack" />
 </p>
+
+## 🚀 Projects
+
+### 🎓 Shepidi Soft Academy
+
+One of my most comprehensive projects: a software academy platform.
+
+[![Visit Website](https://img.shields.io/badge/Visit-shepidisoftacademy.com-facd04?style=for-the-badge&labelColor=000000)](https://www.shepidisoftacademy.com/)
 
 ## 📊 GitHub Stats
 
