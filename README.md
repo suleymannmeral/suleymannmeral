@@ -18,11 +18,12 @@
 - 🎓 Software Engineering graduate, currently pursuing a thesis-based master's degree in Software Engineering
 - ⚙️ Building backend systems with **.NET**
 - ✍️ Creating software education content and contributing to the developer community
+-  Learning Rust
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,git" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,git,rust" alt="tech stack" />
 </p>
 
 ## 🚀 Projects
