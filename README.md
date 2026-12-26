@@ -39,6 +39,14 @@ a swapping platform for university students
 
 [![Visit Website](https://img.shields.io/badge/Visit-unigoasu.com-facd04?style=for-the-badge&labelColor=000000)](https://uni-go-web-sigma.vercel.app/)
 
+### NumoLogic
+
+a mobile game 
+
+[![Visit Website]([https://img.shields.io/badge/Visit-unigoasu.com-facd04?style=for-the-badge&labelColor=000000)](https://uni-go-web-sigma.vercel.app/](https://play.google.com/store/apps/details?id=com.suleymanmeral.numologic))
+
+
+
 ## 📊 GitHub Stats
 
 <p align="center">
