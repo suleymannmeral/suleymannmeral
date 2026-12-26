@@ -25,27 +25,15 @@
   <img src="https://skillicons.dev/icons?i=cs,dotnet,py,git" alt="tech stack" />
 </p>
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🎓 Shepidi Soft Academy
+| Project | Description | Link |
+| :--- | :--- | :---: |
+| **🎓 Shepidi Soft Academy** | A volunteer-driven software academy & community platform offering free bootcamps and digital management tools. | [![Visit](https://img.shields.io/badge/Website-facd04?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://www.shepidisoftacademy.com/) |
+| **⇄ UniGo Takas** | A campus-based item swapping platform designed for university students. | [![Visit](https://img.shields.io/badge/Website-facd04?style=for-the-badge&logo=vercel&logoColor=000000)](https://uni-go-web-sigma.vercel.app/) |
+| **🧩 NumoLogic** | An offline, ad-free mobile number-pattern puzzle game built with Unity. | [![Google Play](https://img.shields.io/badge/Google_Play-facd04?style=for-the-badge&logo=googleplay&logoColor=000000)](https://play.google.com/store/apps/details?id=com.suleymanmeral.numologic) |
 
- a software academy platform.
-
-[![Visit Website](https://img.shields.io/badge/Visit-shepidisoftacademy.com-facd04?style=for-the-badge&labelColor=000000)](https://www.shepidisoftacademy.com/)
-
-### ⇄ UniGo Takas
-
-a swapping platform for university students
-
-[![Visit Website](https://img.shields.io/badge/Visit-unigoasu.com-facd04?style=for-the-badge&labelColor=000000)](https://uni-go-web-sigma.vercel.app/)
-
-### NumoLogic
-
-a mobile game 
-
-[![Visit Website](https://img.shields.io/badge/Visit-NumoLogic-facd04?style=for-the-badge&labelColor=000000)](https://uni-go-web-sigma.vercel.app/](https://play.google.com/store/apps/details?id=com.suleymanmeral.numologic))
-
-
+---
 
 ## 📊 GitHub Stats
 
