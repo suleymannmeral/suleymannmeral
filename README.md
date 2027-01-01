@@ -30,7 +30,6 @@
 | Project | Description | Link |
 | :--- | :--- | :---: |
 | **🎓 Shepidi Soft Academy** | A volunteer-driven software academy & community platform offering free bootcamps and digital management tools. | [![Visit](https://img.shields.io/badge/Website-facd04?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://www.shepidisoftacademy.com/) |
-| **⇄ UniGo Takas** | A campus-based item swapping platform designed for university students. | [![Visit](https://img.shields.io/badge/Website-facd04?style=for-the-badge&logo=vercel&logoColor=000000)](https://uni-go-web-sigma.vercel.app/) |
 | **🧩 NumoLogic** | An offline, ad-free mobile number-pattern puzzle game built with Unity. | [![Google Play](https://img.shields.io/badge/Google_Play-facd04?style=for-the-badge&logo=googleplay&logoColor=000000)](https://play.google.com/store/apps/details?id=com.suleymanmeral.numologic) |
 
 ---
